@@ -1,0 +1,5 @@
+entorno: "Producción"
+moneda_base: "EUR"
+limites_riesgo:
+  max_rv: 0.60  # No más del 60% en bolsa
+  alerta_pnl_negativo: -0.15 # Alerta si cae más del 15%
